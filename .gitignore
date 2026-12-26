@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Bank of England files and series built from them: downloaded, never committed
+data/raw/
+data/processed/
